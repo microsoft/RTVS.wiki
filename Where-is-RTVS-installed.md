@@ -1,10 +1,10 @@
 Quick answer
 ============
 
-PTVS 2.2 is installed in:
+RTVS 1.0 is installed in:
 
 ```
-%ProgramFiles(x86)%\Microsoft Visual Studio <VS version>\Common7\IDE\Extensions\Microsoft\Python Tools for Visual Studio\2.2
+%ProgramFiles(x86)%\Microsoft Visual Studio <VS version>\Common7\IDE\Extensions\Microsoft\R Tools for Visual Studio
 ```
 
 A registry value `InstallDir` containing the full installation directory is stored at:
