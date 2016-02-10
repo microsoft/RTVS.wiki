@@ -1,6 +1,6 @@
-## Getting Started
+Getting Started
 ---------------
-[![Getting Started](Thumbnail png URL: TBD)]
+[![Getting Started](https://github.com/Microsoft/PTVS/wiki/VideoThumbnails/GettingStarted01Small.png)]()]
 (http://aka.ms/rtvstutorial) 
 [Video Tutorial](http://aka.ms/rtvstutorial)
 
