@@ -160,7 +160,7 @@ m. TODO: file a feature enhancement on parameter help so that if you press F1 wi
 n. TODO: file a feature enhancement to see if we can make IntelliSense work with the R attach() syntax which is similar to Visual Basic's with syntax.
 
  
-4. Variable Explorer
+## Variable Explorer
 
  
 a. Provides a list of all variables at global scope. So, if in the REPL you executed:
