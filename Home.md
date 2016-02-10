@@ -23,7 +23,6 @@ Features in Depth
 -----------------
 
 * [Editing](Editor-Features)
- * [Intellisense](Editor-Features#intellisense)
  * [Navigation](Editor-Features#navigation)
 
 * [Interactive REPL](Interactive-REPL)
