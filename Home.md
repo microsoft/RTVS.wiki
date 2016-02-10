@@ -9,11 +9,6 @@ Getting Started
 * [Feature Matrix](Features-Matrix)
 * [Overview Videos](Videos)
 
-Contributing
-------------
-* [Contributing to RTVS](Contributing-to-RTVS)
-* [Build Instructions for RTVS](Build-Instructions-for-RTVS)
-
 Tutorials
 ---------
 * [TBD](TBD)
