@@ -23,6 +23,10 @@ Features in Depth
  * [Switching Scopes](Interactive-REPL#switching-scopes)
  * [Send Code to Interactive](Interactive-REPL#sending-code-to-interactive)
 
+* [Plots and Visualization](Plots-and-Visualization)
+ * [Plots](Plots-and-Visualization#Plots)
+ * [Visualization](Plots-and-Visualization#Visualization)
+
 * [Debugging](Debugging)
  * [Basic Debugging](Debugging#basic-debugging)
  * [Debugging with a Project](Debugging#debugging-with-a-project)
