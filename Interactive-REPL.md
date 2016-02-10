@@ -1,4 +1,4 @@
-# Working with the Interactive Window (REPL)
+# Working with the Interactive Window
 
 For a three minute introduction to the R interactive Window, see this video. TBD: ?confirm this video will exist?
 
