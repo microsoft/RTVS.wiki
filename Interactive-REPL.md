@@ -1,5 +1,4 @@
-Working with the Interactive Window
-===================================
+# Working with the Interactive Window (REPL)
 
 For a three minute introduction to the R interactive Window, see this video. TBD: ?confirm this video will exist?
 
@@ -18,6 +17,59 @@ The interactive window supports executing files or the start file of your projec
 ![Execute Project in Python Interactive menu](Images/ExecuteProjectInPythonInteractive.png)
 
 As well as the built-in Interactive window, you can choose to use IPython if you have it installed. IPython is an advanced yet user-friendly interactive development environment that's cross-platform and has Interactive Parallel Computing features (discussed elsewhere). See [Using IPython with PTVS](Using-IPython-with-PTVS) for more information.
+
+## REPL in general
+ 
+a.       Typing valid R code and pressing ENTER at the end of the line will execute the code on that line.
+
+b. All previous input and output in the REPL is read-only and cannot be changed. You can select output using the mouse and copy to the clipboard using CTRL-C. You can also right-click using the mouse and select copy from the context menu:
+
+
+
+TODO: open bug where CTRL-C on an input line doesn't work (popup menu for copy to clipboard a workaround).
+
+ 
+
+c. You can paste input into the REPL by using CTRL-V at an input prompt or by right-clicking and using the context menu:
+
+ 
+
+
+ 
+
+d. On a single-line REPL input, pressing ENTER anywhere within that line will execute the code on that line:
+
+ 
+
+
+ 
+
+e. If you are executing some code in the REPL, and you want to cancel the currently running code, you can press ESCAPE, or click on the Interrupt R button on the toolbar:
+ 
+
+
+ 
+
+f. While you are executing code in you are building up context (i.e., global variables, function definitions, library loads etc.). This context is collectively called a Workspace, and you have the ability to load and save workspaces. To save a Workspace using a specific filename (the default is .RData), click on the Save Workspace button in the REPL:
+
+
+It brings up this dialog where you can choose where to save the Workspace to:
+ 
+
+g. If you want to reset that context to start over again from a clean slate, you can do so by clicking on the Reset button:
+ 
+
+
+h. If you want to re-load a previous Workspace, you can do so using the Load Workspace button in the REPL toolbar:
+
+This will pop up a dialog that asks you what Workspace file you want to load:
+ 
+
+
+ 
+
+# REPL History
+
 
 Switching Scopes
 ----------------
