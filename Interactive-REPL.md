@@ -24,18 +24,10 @@ a. Typing valid R code and pressing ENTER at the end of the line will execute th
 
 b. All previous input and output in the REPL is read-only and cannot be changed. You can select output using the mouse and copy to the clipboard using CTRL-C. You can also right-click using the mouse and select copy from the context menu:
 
-
-
 TODO: open bug where CTRL-C on an input line doesn't work (popup menu for copy to clipboard a workaround).
 
- 
 
 c. You can paste input into the REPL by using CTRL-V at an input prompt or by right-clicking and using the context menu:
-
- 
-
-
- 
 
 d. On a single-line REPL input, pressing ENTER anywhere within that line will execute the code on that line:
 
@@ -55,7 +47,7 @@ h. If you want to re-load a previous Workspace, you can do so using the Load Wor
 
 This will pop up a dialog that asks you what Workspace file you want to load:
  
-## REPL History
+## REPL history
 
 a. The REPL supports history. Every line that you type and execute using the REPL is preserved in your history. Consider this example:
  
