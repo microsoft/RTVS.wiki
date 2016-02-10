@@ -20,6 +20,10 @@ Features in Depth
  * [Navigation](Editor-Features#navigation)
 
 * [Interactive REPL](Interactive-REPL)
+ * [REPL in general](Interactive-REPL#REPL-in-general)
+ * [REPL history](Interactive-REPL#REPL-history)
+ * [Auto-complete behavior](Interactive-Auto-complete-behavior)
+ * [Variable Explorer](Interactive-REPL#Variable-Explorer)
  * [Switching Scopes](Interactive-REPL#switching-scopes)
  * [Send Code to Interactive](Interactive-REPL#sending-code-to-interactive)
 
