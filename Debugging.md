@@ -43,9 +43,10 @@ Known Issues in the Debugger:
 * Step Out (F11) will sometimes step out of the current block scope (e.g., within a for() loop) and not out of the current function. We are working on a fix for this for a subsequent release.
 * Setting a breakpoint on the first line of a function declaration doesn’t work: line 1 the example below, so don’t do this:
 
-1   f <- function(x) {
-2      print(x + 1)
-3   }
+   f <- function(x) {
+      print(x + 1)
+   }
+
 * We are working on adding tool tips (hover over a variable to see a tooltip display the value of the variable) for a future release.
 * The Browse prompt in the R Interactive Window is frequently out of date with respect to the actual state when debugging. This manifests itself when a debugging session runs to completion, but you still see a Browse> prompt in the R Interactive Window. We are working on a fix for this in a future release.
 * If you are stopped on a breakpoint you may need to press F10 multiple times to step over the line that contains the breakpoint. This is a known issue with R itself (you see similar behavior in RStudio), and we are working on a long term fix for this. You can simply turn off the breakpoint on that line and continue stepping without having to press F10 multiple times to get over that line.
