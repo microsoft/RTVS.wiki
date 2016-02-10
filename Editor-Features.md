@@ -13,9 +13,9 @@ This section describes the editor features in detail.
 
 TBD
 
-Navigation TBD ?applicable?
+Navigation 
 ----------
-
+TBD ?applicable?
 There are four ways to utilize the program analysis to help you navigate your code.
 These are the navigation bar, Go To Definition, Navigate To and Find All References.
 
