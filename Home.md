@@ -1,8 +1,9 @@
 Getting Started
 ---------------
 
-[![Getting Started](https://github.com/Microsoft/PTVS/wiki/VideoThumbnails/GettingStarted01Small.png)](http://aka.ms/rtvstutorial)
+[![Getting Started](https://github.com/Microsoft/PTVS/wiki/VideoThumbnails/GettingStarted01Small.png)](http://aka.ms/rtvstutorial)  
 [Video Tutorial](http://aka.ms/rtvstutorial)
+
 
 * [Installation Instructions](RTVS-Installation)
 * [Feature Matrix](Features-Matrix)
