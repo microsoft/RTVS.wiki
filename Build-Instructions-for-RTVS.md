@@ -24,4 +24,4 @@ You must check the *"C++"* checkbox when installing Visual Studio, because the C
 
 An existing RTVS installation will interfere with the build process, so if you have already installed RTVS you should uninstall it.
 
-Finally you'll need to disable strong name verification for the R Tools binaries. ?TBD?
+Finally you'll need to disable strong name verification for the R Tools binaries. //?TBD: what else is relevant?
