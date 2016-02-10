@@ -126,8 +126,68 @@ Now, if you press DOWN ARROW, you will see that the cursor is on the first line 
 
 j. At any point in time, if you want to force navigation through history and you don't want to navigate to the top / bottom of a multi-line code block (especially annoying with large multi-line code blocks) first, press ALT+UP ARROW or ALT+DOWN ARROW. Notice that the REPL window has toolbar buttons for these as well as tooltips that will help make this feature more discoverable:
 
+
 ## Auto Complete behavior 
 
+a. Typing in the REPL will trigger auto-completion as you are typing. Note that we have both the name of the function in the auto-complete drop-down, as well a brief summary of what the function does in a tool tip. Note that matches are case-sensitive.
+
+
+COMPETE: RStudio shows a summary description of the function as well:
+
+
+b. Auto complete suggestions are also available for members of R objects:
+ 
+
+c. To accept the current highlighted suggestion while typing, press the TAB key:
+
+
+d. To dismiss the autocomplete suggestions while typing, press the ESC.
+
+e. To restore the autocomplete suggestions while typing, press CTRL-SPACE.
+
+f. For a function completion, when you type the open parenthesis character (, we will auto-type the close parenthesis character and pop up function parameter help:
+
+
+g. Since there are multiple overloads for this function, you can click the down caret with your mouse or press TODO get keystroke to get parameter help for the next overload:
+
+ 
+h. You can dismiss the parameter help by pressing ESC
+
+i. If you have dismissed the parameter help popup and you want to get it back, press CTRL-SHIFT-Spacebar to restore it.
+
+j. If you find the parameter help is obscuring text underneath it, as can be the case in the file editor, you can press and hold the CTRL key to make the parameter help text translucent.
+
+ 
+k. If you type a named parameter name with popup help showing, we will boldface and display additional information about that parameter name in the help:
+
+
+l. TODO: file bug on parameter help where you type the named parameter that you switch to the correct overload page (or the first correct overload page) in the parameter help.
+
+m. TODO: file a feature enhancement on parameter help so that if you press F1 with the popup displayed that you go to the detailed HTML doc page.
+
+n. TODO: file a feature enhancement to see if we can make IntelliSense work with the R attach() syntax which is similar to Visual Basic's with syntax.
+
+ 
+4. Variable Explorer
+
+ 
+a. Provides a list of all variables at global scope. So, if in the REPL you executed:
+ 
+
+The variable explorer will show:
+ 
+
+b. If you have a more complex R data frame defined in the REPL, you drill into the data. If you execute these commands:
+ 
+
+You will see this view in the Variable Explorer:
+ 
+
+Next we click on the chevron to drill into the data:
+
+
+We can drill as deep as the data is nested within the data frame:
+ 
 
 ## Switching Scopes //TBD: Relevant to R?
 ----------------
