@@ -1,6 +1,6 @@
 Getting Started
 ---------------
-[![Getting Started](URL: TBD)  
+[![Getting Started](Video URL: TBD)  
 [Video Tutorial](http://aka.ms/rtvstutorial)
 
 * [Installation Instructions](RTVS-Installation)
@@ -14,6 +14,7 @@ Contributing
 
 Tutorials
 ---------
+* [TBD](TBD)
 * [TBD](TBD)
 
 Features in Depth
