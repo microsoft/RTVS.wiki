@@ -28,3 +28,12 @@ The R Tools for Visual Studio extension is completely free, and there are many f
 
 We recommend using Visual Studio 2015 Community Edition, which is the most powerful and has the best extension support. The Express for Web editions are focused on web development and have fewer features, while Express for Desktop includes C++ and features for native development but no web support.
 
+## 1. Install VS & RTVS
+
+**Which one describes you?** | **Installation steps** | **Links**
+----- | ----- | -----
+I already have Visual Studio **2015** and just want R support | Modify VS through Programs and Features and select R Tools for Visual Studio |
+I already have Visual Studio **2013** and just want R support | Install RTVS and you are good to go. | [RTVS 1.0 for VS 2013](https://github.com/Microsoft/RTVS/releases/v1.0) //confirm
+I only have Visual Studio 2012 or 2010, but I still want RTVS | Install RTVS 1.0 | PTVS 1.0 for [VS 2012](https://rtools.codeplex.com/downloads/get/?????) and [VS 2010](https://rtools.codeplex.com/downloads/get/?????)
+I don't have VS installed and want the FREE RTVS/VS version! | Install VS 2015 Community Edition (recommended), Express 2015 for Web or for Desktop <br/> Install RTVS | Visual Studio 2015 [Community Edition](TODO)<br/> [Express for Web](TODO)<br/> [Express for Desktop](TODO)<br/> [RTVS 1.0 for VS 2015](https://github.com/Microsoft/RTVS/releases/v1.0)
+
