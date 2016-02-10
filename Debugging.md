@@ -7,6 +7,81 @@ For a four minute overview of debugging R code with Visual Studio, see this vide
 
 Visual Studio includes support for debugging applications including attaching to running processes, evaluating expressions in the watch and immediate windows, and inspecting local variables, step in, out, and over statements, set the next statement, and breaking on exceptions. With Python Tools for Visual Studio installed, all of this functionality is available for R projects.
 
+## Debugging 
+
+If you’re an experienced Visual Studio user, you’ll find that the debugging experience is a bit different from what you may be used to. For example, if you’re writing a C# console application, you’re used to just pressing F5 to launch your console application under control of the debugger.
+
+In the R World, the experience is a bit different.[1] First, you must attach the debugger to the R Runtime, using the R Tools/Session/Attach Debugger command. 
+
+
+In your everyday work you should use the toolbar in R Interactive, as it saves you a number of mouse clicks / keystrokes:
+
+ 
+Next you need to set any breakpoints that you want to hit in the debugger..
+
+Finally, you need to tell R to run the code that you want to debug. This is called sourcing your file. This tells the R interpreter to run the code inside the file, and since you’ve attached a debugger to the R process, execution will stop at the first appropriate breakpoint.
+
+For example, if the code that you want to debug is at global scope (i.e., not within a function) in a file called Tutorial.R, you would:
+
+1. Attach the debugger to R (you’ll notice that Visual Studio will change your window layout to the debugger window layout).
+2. Set a breakpoint in the file – in the example below, this is on line 3.
+3. Source the file – you can do this via R Tools/Session/Source R Script command, or by typing CTRL+R, CTRL+S with the input focus set to the editor.[2]
+
+
+All standard Visual Studio debugger commands work, with a few known limitations. You can:
+* Set, Delete, and Deactivate Breakpoints
+* Step Over (F10), Step Into (F11) and Step Out (SHIFT-F11) the current line
+* Continue Execution (F5)
+* Inspect local variables using the Locals Window
+* Inspect arbitrary expressions (that are in scope) using Watch Windows
+* Stop Debugging (SHIFT-F5)
+
+After each debugger command, you’ll also see that you are stopped at the Environment Browser prompt in the R Interactive Window.  From there, you can also issue Environment Browser commands (e.g., n for next command, or c to continue execution). 
+
+Known Issues in the Debugger:
+
+* Step Out (F11) will sometimes step out of the current block scope (e.g., within a for() loop) and not out of the current function. We are working on a fix for this for a subsequent release.
+* Setting a breakpoint on the first line of a function declaration doesn’t work: line 1 the example below, so don’t do this:
+
+1   f <- function(x) {
+2      print(x + 1)
+3   }
+* We are working on adding tool tips (hover over a variable to see a tooltip display the value of the variable) for a future release.
+* The Browse prompt in the R Interactive Window is frequently out of date with respect to the actual state when debugging. This manifests itself when a debugging session runs to completion, but you still see a Browse> prompt in the R Interactive Window. We are working on a fix for this in a future release.
+* If you are stopped on a breakpoint you may need to press F10 multiple times to step over the line that contains the breakpoint. This is a known issue with R itself (you see similar behavior in RStudio), and we are working on a long term fix for this. You can simply turn off the breakpoint on that line and continue stepping without having to press F10 multiple times to get over that line.
+* Editing the value of variables in a watch or locals window does not currently work. This will be fixed in a future release.
+
+[1] R is different than C# because there isn’t a main() function to start debugging at. Furthermore, since there isn’t a compilation step either, you need to first tell RTVS what code you would like to debug. In this way, R is more like ASP.NET debugging, where you need to tell Visual Studio which page to start debugging at. In the Public Preview of RTVS, we’re looking to make the model more similar to the ASP.NET model to simplify things, and to allow you to return to F5-style debugging.
+
+[2] Note that calling the standard source() function from the R Interactive Window will not work in this scenario. 
+
+## Variable Explorer and Table View
+
+We have greatly improved the Variable Explorer over the Preview 2. You can launch it from the R Tools/Windows/Variable Explorer menu:
+
+ 
+As you can see in the Variable Explorer, if a variable can be viewed in a tabular format, you will see an icon at the far left of the Value column. Clicking on that will open that in the Table View. 
+
+ 
+### Known Issues in the Variable Explorer / Table View:
+
+-	The last column and/or last row in the Table View may be partially cut off. We are working on a fix for this in a future release.
+
+##History Window
+
+We now have a History window that shows all of the commands that you have typed into the R Interactive Window. If you want to “replay” a command, double-click on the line in the History Window that you want to send to the R Interactive Window. You will need to press ENTER in the R Interactive Window to actually run the command. One notable feature of the R History Window is that it supports multi-line mode (enabled by default). In this mode, we will send a multi-line statement (e.g., a function definition) in its entirety to the R Interactive Window when you double click on it:
+
+
+If you don’t like this multi-line functionality, you can always turn it off by clicking on the icon on the far right of the R History toolbar. You also have the option to save your history, load a previous history from a file, send a command to the R Interactive Window or the active editor, as well as clearing all the entries in the History Window.
+
+##Streamlined Data Scientist Window Layout Settings Command
+
+In response to feedback, we have created a new top-level command to reset Visual Studio to a simpler set of toolbars and menus that is more appropriate for the Data Scientist workflow. You can do this through the R new Tools / Data Science Settings command:
+
+ 
+--------------------------------------------------------
+
+BELOW IS FROM PTVS - TDB: relevant?
 This section provides a brief overview of debugging in Visual Studio, and details the extensions and features specific to R projects.
 
 Basic Debugging
