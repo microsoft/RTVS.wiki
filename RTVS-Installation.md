@@ -11,7 +11,7 @@ Here's the general overview of installing the IDE:
 
 3. Install an R interpreter and libraries (these are *not* bundled with RTVS)
 
-[![RTVS Install](Images/RTVSRTMInstall.png)](Images/RTVSRTMInstall.png) //png links needed
+[![RTVS Install](Images/RTVSRTMInstall.png)](Images/RTVSRTMInstall.png) //TBD: png links needed
 
 ## A complete and perpetually FREE R IDE
 
