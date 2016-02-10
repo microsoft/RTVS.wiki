@@ -6,7 +6,6 @@ Getting Started
 
 
 * [Installation Instructions](RTVS-Installation)
-* [Feature Matrix](Features-Matrix)
 * [Overview Videos](Videos)
 
 Tutorials
