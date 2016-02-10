@@ -13,9 +13,11 @@ This section describes the editor features in detail.
 
 TBD
 
-Navigation 
+Navigation
 ----------
-TBD ?applicable?
+
+TBD ?applicable to RTVS?
+
 There are four ways to utilize the program analysis to help you navigate your code.
 These are the navigation bar, Go To Definition, Navigate To and Find All References.
 
