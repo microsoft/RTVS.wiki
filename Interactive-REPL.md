@@ -119,7 +119,7 @@ Now, if you press DOWN ARROW, you will see that the cursor is on the first line 
 j. At any point in time, if you want to force navigation through history and you don't want to navigate to the top / bottom of a multi-line code block (especially annoying with large multi-line code blocks) first, press ALT+UP ARROW or ALT+DOWN ARROW. Notice that the REPL window has toolbar buttons for these as well as tooltips that will help make this feature more discoverable:
 
 
-## Auto Complete behavior 
+## Auto-complete behavior 
 
 a. Typing in the REPL will trigger auto-completion as you are typing. Note that we have both the name of the function in the auto-complete drop-down, as well a brief summary of what the function does in a tool tip. Note that matches are case-sensitive.
 
@@ -181,7 +181,7 @@ Next we click on the chevron to drill into the data:
 We can drill as deep as the data is nested within the data frame:
  
 
-## Switching Scopes //TBD: Relevant to R?
+## Switching Scopes
 ----------------
 
 The interactive window when initially started is in the scope for the main module. If you bring up the interactive window without starting a file, the module is empty. If you start a file or your project, the module contents is the starting file, as if you ran it from the command prompt. You can also view other scopes which contain user code and switch amongst them to execute code within those modules. For example, after typing `import os` a number of modules execute, and you can now switch between them using the File Scope drop down. 
