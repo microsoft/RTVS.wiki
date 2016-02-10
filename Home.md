@@ -1,6 +1,7 @@
 Getting Started
 ---------------
 [![Getting Started](Thumbnail png URL: TBD)]
+(http://aka.ms/rtvstutorial) 
 [Video Tutorial](http://aka.ms/rtvstutorial)
 
 * [Installation Instructions](RTVS-Installation)
