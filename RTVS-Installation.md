@@ -1,7 +1,7 @@
 R Tools for Visual Studio Installation
 ===========================================
 
-## Features Matrix
+## Prerequisites
 
 PTVS can be installed in the following editions of Visual Studio:
 * [Visual Studio 2015 RC] (https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs)
