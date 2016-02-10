@@ -20,7 +20,7 @@ As well as the built-in Interactive window, you can choose to use IPython if you
 
 ## REPL in general
  
-a.       Typing valid R code and pressing ENTER at the end of the line will execute the code on that line.
+a. Typing valid R code and pressing ENTER at the end of the line will execute the code on that line.
 
 b. All previous input and output in the REPL is read-only and cannot be changed. You can select output using the mouse and copy to the clipboard using CTRL-C. You can also right-click using the mouse and select copy from the context menu:
 
@@ -39,15 +39,7 @@ c. You can paste input into the REPL by using CTRL-V at an input prompt or by ri
 
 d. On a single-line REPL input, pressing ENTER anywhere within that line will execute the code on that line:
 
- 
-
-
- 
-
 e. If you are executing some code in the REPL, and you want to cancel the currently running code, you can press ESCAPE, or click on the Interrupt R button on the toolbar:
- 
-
-
  
 
 f. While you are executing code in you are building up context (i.e., global variables, function definitions, library loads etc.). This context is collectively called a Workspace, and you have the ability to load and save workspaces. To save a Workspace using a specific filename (the default is .RData), click on the Save Workspace button in the REPL:
@@ -59,19 +51,85 @@ It brings up this dialog where you can choose where to save the Workspace to:
 g. If you want to reset that context to start over again from a clean slate, you can do so by clicking on the Reset button:
  
 
-
 h. If you want to re-load a previous Workspace, you can do so using the Load Workspace button in the REPL toolbar:
 
 This will pop up a dialog that asks you what Workspace file you want to load:
  
+## REPL History
 
-
+a. The REPL supports history. Every line that you type and execute using the REPL is preserved in your history. Consider this example:
  
 
-# REPL History
+In this case your history will contain 3 entries: 3 + 3, 4 + 4, and 5 + 5.
+ 
+
+b. The REPL supports navigating through history. If you have an empty input and you press the UP ARROW key, we will put the first entry in your history into the current input line:
+ 
+
+c. If you press UP ARROW repeatedly, you will navigate backwards through your REPL history until you reach the first element in your history. Pressing UP ARROW once you have reached the "top" of your history has no effect:
+ 
+
+d. Pressing DOWN ARROW repeatedly will navigate you forwards through your history until you reach the most recent element in your history. Pressing DOWN ARROW once you have reached the "bottom" of your history has no effect:
+ 
+
+e. If you start typing something on the current line, and then press UP ARROW, the current line will be added to your history. 
+ 
+Now press UP ARROW: 
+
+Now press DOWN ARROW:
+ 
+Note that what you originally typed is preserved in this case, and that we have positioned the cursor at the start of the line. TODO: start or end in this case? 
+ 
+
+f. The REPL supports multi-line behavior. So if you define a function and press {, we will both auto-type } for you as well as enable smart multi-line behavior. 
+ 
+
+This means that if you press the ENTER key while your cursor is positioned within the curly brace scope, we will enter multi-line mode and place the cursor at the correctly indented position:
+ 
+
+TODO: If you are not on Visual Studio Update 1, you'll see this unfortunate behavior instead:
+
+This is a bug in the VS REPL and will be fixed in Update 1 (due in Nov).
 
 
-Switching Scopes
+g. In multi-line mode, the ENTER key will execute the multi-line block only when it is positioned at the very end of the multi-line block:
+
+
+If you want to execute the multi-line block when your cursor is not at the very end of the multi-line block, you can press CTRL-ENTER from anywhere within the multi-line block.
+
+
+h. The multi-line REPL has unique behavior with respect to history. If you are within a multi-line block, the cursor arrow keys (LEFT, RIGHT, UP, and DOWN) will navigate throughout the code block, just like it were an editor window. However, if you are on the first line of a multi-line code block and press the UP ARROW key, the REPL will replace the current multi-line code block with the most recent item from history. Below you can see that the caret is positioned on the first line of the multi-line block. 
+ 
+
+When I press CURSOR UP from this point, you will see that the multi-line block was replaced by "5 + 5", the most recent item from my history:
+ 
+
+If I press CURSOR DOWN at this point, my original input will be restored:
+ 
+
+Note that the cursor is positioned at the start of the first line, which makes it easy to reverse direction and go backwards in history with a single CURSOR UP keypress.
+ 
+
+i. Now consider a case where the last two most recent entries in history are multi-line inputs:
+ 
+
+If you press CURSOR UP once, you will see that the current input line now contains the sub() function definition:
+ 
+
+Note that the cursor is positioned at the very end of the sub function definition. This lets a user immediately hit ENTER to execute the multi-line code block. This was done to optimize for the case of users repeatedly re-executing the same command by pressing CURSOR UP + ENTER repeatedly.
+
+ 
+If you press UP ARROW two more times, you will wind up on the first line of the sub() function definition multi-line code block. If you press UP ARROW one more time, you will see the sub() function multi-line code block replaced by the add() function multi-line code block. As was the case before, notice how the cursor is placed at the very end of the add() function multi-line code block. This makes it convenient for the user to immediately hit ENTER to execute that multi-line code block.
+ 
+Now, if you press DOWN ARROW, you will see that the cursor is on the first line of the next most recent item in history. This was done so that you can immediately go backwards in history by pressing CURSOR UP. Note that the position of the cursor will not let you go down and immediately execute the multi-line code block by pressing ENTER in this case. You can execute by either moving to the last character in the multi-line code block and pressing ENTER, or by pressing CTRL-ENTER from anywhere in the multi-line code block.
+ 
+
+j. At any point in time, if you want to force navigation through history and you don't want to navigate to the top / bottom of a multi-line code block (especially annoying with large multi-line code blocks) first, press ALT+UP ARROW or ALT+DOWN ARROW. Notice that the REPL window has toolbar buttons for these as well as tooltips that will help make this feature more discoverable:
+
+## Auto Complete behavior 
+
+
+## Switching Scopes //TBD: Relevant to R?
 ----------------
 
 The interactive window when initially started is in the scope for the main module. If you bring up the interactive window without starting a file, the module is empty. If you start a file or your project, the module contents is the starting file, as if you ran it from the command prompt. You can also view other scopes which contain user code and switch amongst them to execute code within those modules. For example, after typing `import os` a number of modules execute, and you can now switch between them using the File Scope drop down. 
