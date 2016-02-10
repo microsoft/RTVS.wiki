@@ -10,8 +10,8 @@ PTVS 2.2 is installed in:
 A registry value `InstallDir` containing the full installation directory is stored at:
 
 ```
-(64-bit Windows) HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\PythonTools\<VS version>
-(32-bit Windows) HKEY_LOCAL_MACHINE\Software\Microsoft\PythonTools\<VS version>
+(64-bit Windows) HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\RTools\<VS version> //confirm
+(32-bit Windows) HKEY_LOCAL_MACHINE\Software\Microsoft\RTools\<VS version>       //confirm
 ```
 
 where `VS version` is `14.0`, `12.0`, `11.0` or `10.0`. See below for full installation paths.
