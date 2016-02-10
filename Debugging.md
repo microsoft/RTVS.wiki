@@ -38,7 +38,7 @@ All standard Visual Studio debugger commands work, with a few known limitations.
 
 After each debugger command, you’ll also see that you are stopped at the Environment Browser prompt in the R Interactive Window.  From there, you can also issue Environment Browser commands (e.g., n for next command, or c to continue execution). 
 
-Known Issues in the Debugger:
+### Known Issues in the Debugger:
 
 * Step Out (F11) will sometimes step out of the current block scope (e.g., within a for() loop) and not out of the current function. We are working on a fix for this for a subsequent release.
 * Setting a breakpoint on the first line of a function declaration doesn’t work: line 1 the example below, so don’t do this:
