@@ -1,4 +1,4 @@
-# Working with the Interactive Window
+## Working with the Interactive Window
 
 For a three minute introduction to the R interactive Window, see this video. TBD: ?confirm this video will exist?
 
@@ -142,8 +142,7 @@ The interactive window also supports several meta commands. All meta commands st
 
 ![Interactive Window in the UserDict scope](Images/InteractiveUserDictScope.png)
 
-Code Completions
-----------------
+## Code Completions
 
 The interactive window includes IntelliSense based on the live objects, unlike the code editor where only source code analysis is used. The main benefit of this is that the suggestions are always more correct in the interactive window, especially when code is being dynamically generated. The drawback is that functions which have side effects may impact your development experience, for example, logging messages may interrupt your typing. If this is a problem, you can modify the behavior.
 
@@ -154,9 +153,7 @@ Interactive options are available through the Python Environments window, or thr
 If "Never evaluate expressions" is selected, the normal IntelliSense engine will be used for suggestions. If "Never evaluate expressions containing calls" is selected, simple expressions such as "a.b" will be evaluated but expressions involving calls, such as "a().b", will use the normal engine. Finally, "Always evaluate expressions" will execute the complete expression to get suggestions, regardless of whether it may have side-effects.
 
 
-<a id="SendTo" />
-Sending Code to Interactive
----------------------------
+## Sending Code to Interactive
 
 In addition to working within the interactive window there are commands available that send selected code from the editor to the interactive window. This lets you work within the interactive window, update code in the editor, and then quickly send the updated code to the interactive window. 
 
