@@ -19,7 +19,7 @@ where `VS version` is `14.0`, `12.0`, `11.0` or `10.0`. See below for full insta
 All Users
 =========
 
-By default, PTVS is installed for all users on the computer. Full installation paths for all released versions are shown below. (For 32-bit versions of Windows, replace `%ProgramFiles(x86)%` with `%ProgramFiles%`.)
+By default, RTVS is installed for all users on the computer. Full installation paths for all released versions are shown below. (For 32-bit versions of Windows, replace `%ProgramFiles(x86)%` with `%ProgramFiles%`.)
 
 **RTVS Version** | **VS Version** | **Path**
 ----- | ----- | -----
