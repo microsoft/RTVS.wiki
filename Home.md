@@ -1,4 +1,4 @@
-Getting Started
+## Getting Started
 ---------------
 [![Getting Started](Thumbnail png URL: TBD)]
 (http://aka.ms/rtvstutorial) 
