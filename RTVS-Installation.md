@@ -9,15 +9,27 @@ RTVS can be installed in the following editions of Visual Studio:
 
 ## Quick Start
 
-Here's the general overview of installing the IDE:
+Welcome to R Tools for Visual Studio (RTVS) Preview 3!
 
-1. Install Visual Studio 2015 Community or higher and select Custom installation.
+We’re looking for your feedback! This is the final internal preview before we go public with RTVS, so please join the internal community by clicking on this link if you haven’t already. If you have joined our community already, feel free to send mail to rtvsdisc@microsoft.com with your feedback.
 
-2. Check "R Tools for Visual Studio" under "Programming Languages"
+If you’re reporting a bug, oftentimes it’s helpful to send logs, which is why we’ve added a feature to RTVS to make it easy to send mail with logs automatically attached. You can use the R Tools/Feedback/Send a Frown command to send mail with attached logs to rtvsdisc@microsoft.com. 
 
-3. Install an R interpreter and libraries (these are *not* bundled with RTVS)
+Key new features in Preview 3:
+-	Debugging support! Please read the notes on debugging support below
+-	New graphical plotting device implementation, that no longer relies on R GUI support for rendering
+-	Improved Variable Explorer and Table Viewer
+-	History Window
+-	Simplified experience for setting Visual Studio to Data Science window and menu layout
 
-[![RTVS Install](Images/RTVSRTMInstall.png)](Images/RTVSRTMInstall.png) //TBD: png links needed
+Please remember: this is an internal release of RTVS intended for use only by Microsoft FTEs, and is covered under the Microsoft Confidential Information Policy.
+
+Installation
+1.	You must have Visual Studio 2015 installed on your machine. Earlier versions of Visual Studio are not supported.
+2.	You may download Community Edition if you don’t already have a copy of Professional or Enterprise. As a Microsoft Employee, remember that you are entitled to a free MSDN Universal Subscription, which includes copies of Pro and Enterprise Visual Studio.
+3.	Please uninstall any previous versions of RTVS that you may have on your machine.
+4.	Install RTVS from: \\pytools\release\rtvs\preview3\rtvs.exe 
+
 
 ## A complete and perpetually FREE R IDE
 
