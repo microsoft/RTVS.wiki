@@ -25,7 +25,6 @@ Features in Depth
 * [Editing](Editor-Features)
  * [Intellisense](Editor-Features#intellisense)
  * [Navigation](Editor-Features#navigation)
- * [Code Formatting](Code-Formatting)
 
 * [Interactive REPL](Interactive-REPL)
  * [Switching Scopes](Interactive-REPL#switching-scopes)
