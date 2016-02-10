@@ -4,7 +4,7 @@ Getting Started
 (http://aka.ms/rtvstutorial) 
 [Video Tutorial](http://aka.ms/rtvstutorial)
 
-* [RTVS Installation Instructions](RTVS-Installation)
+* [Installation Instructions](RTVS-Installation)
 * [Feature Matrix](Features-Matrix)
 * [Overview Videos](Videos)
 
