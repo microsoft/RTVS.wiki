@@ -19,8 +19,9 @@ The interactive window supports executing files or the start file of your projec
 
 As well as the built-in Interactive window, you can choose to use IPython if you have it installed. IPython is an advanced yet user-friendly interactive development environment that's cross-platform and has Interactive Parallel Computing features (discussed elsewhere). See [Using IPython with PTVS](Using-IPython-with-PTVS) for more information.
 
-REPL in general
+##REPL in general
 ----------------
+
 a. Typing valid R code and pressing ENTER at the end of the line will execute the code on that line.
 
 b. All previous input and output in the REPL is read-only and cannot be changed. You can select output using the mouse and copy to the clipboard using CTRL-C. You can also right-click using the mouse and select copy from the context menu:
