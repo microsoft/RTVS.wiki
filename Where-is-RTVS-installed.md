@@ -10,11 +10,11 @@ RTVS 1.0 is installed in:
 A registry value `InstallDir` containing the full installation directory is stored at:
 
 ```
-(64-bit Windows) HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\RTools\<VS version> //confirm
-(32-bit Windows) HKEY_LOCAL_MACHINE\Software\Microsoft\RTools\<VS version>       //confirm
+(64-bit Windows) HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\???\<VS version> //TBD: don't see it
+(32-bit Windows) HKEY_LOCAL_MACHINE\Software\Microsoft\????\<VS version>       //TBD: don't see it
 ```
 
-where `VS version` is `14.0`, `12.0`, `11.0` or `10.0`. See below for full installation paths.
+where `VS version` here is `14.0`.See below for full installation paths.
 
 All Users
 =========
