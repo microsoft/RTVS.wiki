@@ -4,6 +4,7 @@ a.The help window pops up within Visual Studio (added in Preview 2) as a tool wi
 
 ![](C:\Users\bradsev\Pictures\MS\RTVS\Help1.bmp)
 
+
 Image
 
 a. All standard Visual Studio tool window behavior is available to the R Help window.
