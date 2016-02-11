@@ -11,6 +11,7 @@ RTVS can be installed in the following editions of Visual Studio:
 2. You may download Community Edition if you don’t already have a copy of Professional or Enterprise.
 3. **Please (you must) uninstall any previous versions of RTVS that you may have on your machine.**
 4. Install RTVS from: **\\\pytools\release\rtvs\preview3.1\rtvs.exe**
+5. Select the Data Science mode when prompted during installation.
 
 
 ## A complete and perpetually FREE R IDE
