@@ -7,14 +7,10 @@ RTVS can be installed in the following editions of Visual Studio:
 * [Visual Studio 2015 Update 1 or higher] (https://www.visualstudio.com/news/vs2015-update1-vs)
 
 ## Quick Start: Installation:
-
 1. You must have Visual Studio 2015 installed on your machine. Earlier versions of Visual Studio are not supported.
-
-2.You may download Community Edition if you don’t already have a copy of Professional or Enterprise. As a Microsoft Employee, remember that you are entitled to a free MSDN Universal Subscription, which includes copies of Pro and Enterprise Visual Studio.
-
-3.Please uninstall any previous versions of RTVS that you may have on your machine.
-
-4.Install RTVS from: \\pytools\release\rtvs\preview3\rtvs.exe 
+2. You may download Community Edition if you don’t already have a copy of Professional or Enterprise. As a Microsoft Employee, remember that you are entitled to a free MSDN Universal Subscription, which includes copies of Pro and Enterprise Visual Studio.
+3. Please uninstall any previous versions of RTVS that you may have on your machine.
+4. Install RTVS from: \\pytools\release\rtvs\preview3\rtvs.exe 
 
 
 ## A complete and perpetually FREE R IDE
