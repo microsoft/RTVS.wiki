@@ -23,5 +23,4 @@ By default, RTVS is installed for all users on the computer. Full installation p
 
 **RTVS Version** | **VS Version** | **Path**
 ----- | ----- | -----
-1.0 | 2015 | `%ProgramFiles(x86)%\Microsoft Visual Studio 14.0\Common7\IDE\Extensions\Microsoft\R Tools for Visual Studio`
-1.0 | 2013 | `%ProgramFiles(x86)%\Microsoft Visual Studio 12.0\Common7\IDE\Extensions\Microsoft\R Tools for Visual Studio`
+0.1 | 2015 | `%ProgramFiles(x86)%\Microsoft Visual Studio 14.0\Common7\IDE\Extensions\Microsoft\R Tools for Visual Studio`
