@@ -10,7 +10,7 @@ RTVS can be installed in the following editions of Visual Studio:
 1. You must have Visual Studio 2015 Update 1 or higher installed on your machine. Earlier versions of Visual Studio are not supported.
 2. You may download Community Edition if you don’t already have a copy of Professional or Enterprise.
 3. Please uninstall any previous versions of RTVS that you may have on your machine.
-4. Install RTVS from: **\\pytools\release\rtvs\preview3\rtvs.exe**
+4. Install RTVS from: **\\\pytools\release\rtvs\preview3.1\rtvs.exe**
 
 
 ## A complete and perpetually FREE R IDE
@@ -28,6 +28,6 @@ We recommend using **Visual Studio 2015 Community Edition**, which is the most p
 
 **Which one describes you?** | **Installation steps** | **Links**
 ----- | ----- | -----
-I already have Visual Studio **2015** and just want R support | Install VS 2015 Update 1 <br/> Install RTVS | [VS 2015 Update 1](https://www.visualstudio.com/news/vs2015-update1-vs) <br/>[RTVS 0.1 for VS 2015](\\pytools\release\rtvs\preview3\rtvs.exe)
-I don't have VS installed and want the FREE RTVS/VS version! | Install VS 2015 Community Edition (recommended)<br/> Install VS 2015 Update 1<br/> Install RTVS | [Visual Studio 2015 Community Edition](https://www.visualstudio.com/)<br/>  [RTVS 0.1 for VS 2015](\\pytools\release\rtvs\preview3\rtvs.exe)
+I already have Visual Studio **2015** and just want R support | Install VS 2015 Update 1 <br/> Install RTVS | [VS 2015 Update 1](https://www.visualstudio.com/news/vs2015-update1-vs) <br/>[RTVS 0.1 for VS 2015](\\pytools\release\rtvs\preview3.1\rtvs.exe)
+I don't have VS installed and want the FREE RTVS/VS version! | Install VS 2015 Community Edition (recommended)<br/> Install VS 2015 Update 1<br/> Install RTVS | [Visual Studio 2015 Community Edition](https://www.visualstudio.com/)<br/>  [RTVS 0.1 for VS 2015](\\pytools\release\rtvs\preview3.1\rtvs.exe)
 
