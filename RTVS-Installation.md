@@ -28,6 +28,6 @@ We recommend using **Visual Studio 2015 Community Edition**, which is the most p
 
 **Which one describes you?** | **Installation steps** | **Links**
 ----- | ----- | -----
-I already have Visual Studio **2015** and just want R support | Modify VS through Programs and Features and select R Tools for Visual Studio | [RTVS 1.0 for VS 2015](https://github.com/Microsoft/RTVS/releases) //TBD confirm link
-I don't have VS installed and want the FREE RTVS/VS version! | Install VS 2015 Community Edition (recommended), Express 2015 for Web or for Desktop <br/> Install RTVS | Visual Studio 2015 [Community Edition](TODO)<br/> [Express for Web](TODO)<br/> [Express for Desktop](TODO)<br/> [RTVS 1.0 for VS 2015](https://github.com/Microsoft/RTVS/releases/v1.0)
+I already have Visual Studio **2015** and just want R support | Modify VS through Programs and Features and select R Tools for Visual Studio | [RTVS 0.1 for VS 2015](\\pytools\release\rtvs\preview3\rtvs.exe)
+I don't have VS installed and want the FREE RTVS/VS version! | Install VS 2015 Community Edition (recommended), Express 2015 for Web or for Desktop <br/> Install RTVS | Visual Studio 2015 [Community Edition](TODO)<br/> [Express for Web](TODO)<br/> [Express for Desktop](TODO)<br/> [RTVS 0.1 for VS 2015](\\pytools\release\rtvs\preview3\rtvs.exe)
 
