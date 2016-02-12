@@ -42,8 +42,7 @@ Features in Depth
  * [Send Code to Interactive](Interactive-REPL#sending-code-to-interactive)
 
 * [Plots and Visualization](Plots-and-Visualization)
- * [Plots](Plots-and-Visualization#Plots)
- * [Visualization](Plots-and-Visualization#Visualization)
+ * [Plotting](Plots-and-Visualization#Plotting)
 
 * [Debugging](Debugging)
  * [Basic Debugging](Debugging#basic-debugging)
