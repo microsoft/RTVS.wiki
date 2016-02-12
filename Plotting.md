@@ -4,9 +4,9 @@ a. We have support for generating R plots as part of the interactive programming
 
 `> plot(1:100)`
 
-It creates a new Visual Studio tool window (added in Preview 2) that contains the plot figure:
+It creates a new Visual Studio **R Plot** window that contains the plot figure:
 
-[Linear plot]()https://github.com/Microsoft/RTVS/wiki/plot-1to100.PNG
+[Linear plot](https://github.com/Microsoft/RTVS/wiki/plot-1to100.PNG)
  
 b. Since the plot window is a Visual Studio tool window:
 
