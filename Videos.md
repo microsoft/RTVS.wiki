@@ -11,10 +11,10 @@ This short series of six 3-5 minute videos covers the main features of R Tools f
 
 [![Video 1: Installing](VideoThumbnails/GettingStarted01.png)](https://youtu.be/?TBD?)
 
-[![Video 2: Projects](VideoThumbnails/GettingStarted02Small.png)](https://youtu.be/?TBD?)) 
+[![Video 2: Projects](VideoThumbnails/GettingStarted02Small.png)](https://youtu.be/?TBD?)
 
-[![Video 3: Editing](VideoThumbnails/GettingStarted03Small.png)](https://youtu.be/?TBD?)) 
+[![Video 3: Editing](VideoThumbnails/GettingStarted03Small.png)](https://youtu.be/?TBD?)
 
-[![Video 4: Debugging](VideoThumbnails/GettingStarted04Small.png)](https://youtu.be/?TBD?)) 
+[![Video 4: Debugging](VideoThumbnails/GettingStarted04Small.png)](https://youtu.be/?TBD?)
 
-[![Video 5: Interactive](VideoThumbnails/GettingStarted05Small.png)](https://youtu.be/?TBD?)) 
+[![Video 5: Interactive](VideoThumbnails/GettingStarted05Small.png)](https://youtu.be/?TBD?)
