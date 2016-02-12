@@ -1,9 +1,9 @@
 # What is RTVS
 
-[![Python Tools for Visual Studio](VideoThumbnails/WhatIsPTVSSmall.png)](https://channel9.msdn.com/events/Visual-Studio/?TBD?)
+[![R Tools for Visual Studio](VideoThumbnails/WhatIsRTVS.png)](https://channel9.msdn.com/events/Visual-Studio/?TBD?)
 
 A three minute introduction to R, Visual Studio, and how to get them.
-//TBD: how many of these are planned?
+//TBD: placeholders - how many of these are planned?
 
 # Getting Started with RTVS
 
