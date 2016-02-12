@@ -1,8 +1,9 @@
 # What is RTVS
 
-[![Python Tools for Visual Studio](VideoThumbnails/WhatIsPTVSSmall.png)](https://channel9.msdn.com/events/Visual-Studio/Visual-Studio-2015-Final-Release-Event/R-Tools-for-Visual-Studio-2015)
+[![Python Tools for Visual Studio](VideoThumbnails/WhatIsPTVSSmall.png)](https://channel9.msdn.com/events/Visual-Studio/?TBD?)
 
-A three minute introduction to R, Visual Studio, and how to get them.//TBD: how many of these are planned?
+A three minute introduction to R, Visual Studio, and how to get them.
+//TBD: how many of these are planned?
 
 # Getting Started with RTVS
 
