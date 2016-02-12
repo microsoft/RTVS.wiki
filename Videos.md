@@ -2,13 +2,13 @@
 
 [![Python Tools for Visual Studio](VideoThumbnails/WhatIsPTVSSmall.png)](https://channel9.msdn.com/events/Visual-Studio/Visual-Studio-2015-Final-Release-Event/R-Tools-for-Visual-Studio-2015)
 
-A three minute introduction to R, Visual Studio, and how to get them.
+A three minute introduction to R, Visual Studio, and how to get them.//TBD: how many of these are planned?
 
 # Getting Started with RTVS
 
 This short series of six 3-5 minute videos covers the main features of R Tools for Visual Studio.
 
-[![Video 1: Installing](VideoThumbnails/GettingStarted01.png)](https://youtu.be/_okUV47eM5c?list=PLReL099Y5nRdLgGAdrb_YeTdEnd23s6Ff)
+[![Video 1: Installing](VideoThumbnails/GettingStarted01.png)](https://youtu.be/???)
 
 [![Video 2: Projects](VideoThumbnails/GettingStarted02Small.png)](https://youtu.be/KHPoVpL7zHg?list=PLReL099Y5nRdLgGAdrb_YeTdEnd23s6Ff) 
 
