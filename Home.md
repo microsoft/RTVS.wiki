@@ -24,8 +24,7 @@ Please remember: this is an partner release of RTVS intended for use only by Mic
 
 Tutorials
 ---------
-* [TBD](TBD)
-* [TBD](TBD)
+* [Start a new project](Start-a-new-project)
 
 Features in Depth
 -----------------
