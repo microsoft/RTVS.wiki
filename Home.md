@@ -20,7 +20,3 @@ Release Notes
 -------------
 
 See the downloads page for each release to read the release notes.
-
-Other Pages
------------
- * [Where is RTVS installed?](Where-is-RTVS-installed)
